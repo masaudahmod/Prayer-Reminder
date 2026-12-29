@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">নামাজের সময়</string>
+    <string name="nav_today">আজকের সময়</string>
+    <string name="nav_quran">কুরআন</string>
+    <string name="nav_calendar">ক্যালেন্ডার</string>
+    <string name="nav_amal">আমল</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="notification_channel_name">নামাজের ওয়াক্তের অ্যালার্ট</string>
+    <string name="notification_channel_desc">নির্বাচিত ওয়াক্ত শুরু হলে আপনাকে স্মরণ করিয়ে দেওয়া হবে</string>
+    <string name="prayer_alert_title">%1$s ওয়াক্ত শুরু হয়েছে</string>
+    <string name="prayer_alert_body">%2$s সময়সূচি অনুযায়ী এখন %1$s নামাজের সময়।</string>
+</resources>

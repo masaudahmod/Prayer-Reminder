@@ -1,0 +1,6 @@
+{
+  "name": "নামাজের সময়",
+  "description": "বাংলাদেশের জন্য অফলাইন, বিজ্ঞাপনমুক্ত ও বাংলা-প্রাধান্যপ্রাপ্ত নামাজের সময়সূচি অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
